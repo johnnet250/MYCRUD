@@ -1,0 +1,55 @@
+body{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.form{
+    background-color:white ;
+    height:70%;
+    width: 30%;
+    border: none;
+    border-radius: 30px;
+    
+    
+    
+}
+    
+.l1{
+    margin-left:40px;
+}
+.i1{
+    margin-left:60px;
+    background: transparent;
+    border: none;
+    
+    border-bottom: 2px solid black;
+}
+h1{
+display: flex;
+margin-left:20%
+}
+.su{
+    width:40%;
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    margin-left: 20%;
+    margin-top: 20px;
+    height:25px;
+    cursor: pointer;
+
+
+}
+.su:hover{
+    background-color: blue;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover{
+    color:yellowgreen;
+}
